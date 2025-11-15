@@ -1,0 +1,9 @@
+EAS Preview Build Link sẽ được cập nhật sau khi chạy lệnh build.
+
+Hướng dẫn:
+1. Chạy: eas build --platform android --profile preview
+2. Copy link từ kết quả build
+3. Paste link vào file này
+
+Link Preview: (chưa có)
+
